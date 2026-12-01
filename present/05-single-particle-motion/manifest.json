@@ -155,7 +155,7 @@
       "background": "light",
       "alt": "5.1 The Lorentz force and uniform-field gyromotion: Field smoothness and Fourier cutoff",
       "repeat": false,
-      "widget": "../../notebooks/slide-fourier-cutoff.html?v=e6e6f401",
+      "widget": "../../notebooks/slide-fourier-cutoff.html?v=405427fe",
       "region": {
         "x": 0.06734006734006734,
         "y": 0.19047619047619047,
@@ -480,7 +480,7 @@
       "loop": true
     },
     {
-      "src": "p64.svg?v=7a756d1c",
+      "src": "p64.svg?v=0f6a41cd",
       "kind": "static",
       "background": "light",
       "alt": "5.4 Nonuniform fields: grad-B, curvature, and mirrors: Loss cone in velocity space",
@@ -565,7 +565,7 @@
       "background": "light",
       "alt": "5.4 Nonuniform fields: grad-B, curvature, and mirrors: Drifts around the Earth",
       "repeat": false,
-      "widget": "../../notebooks/slide-gravity-drift-earth.html?v=0e23e820",
+      "widget": "../../notebooks/slide-gravity-drift-earth.html?v=7812e30e",
       "region": {
         "x": 0.06734006734006734,
         "y": 0.19047619047619047,
@@ -579,7 +579,7 @@
       "background": "light",
       "alt": "5.4 Nonuniform fields: grad-B, curvature, and mirrors: Tokamak: drift, charge separation, E × B",
       "repeat": false,
-      "widget": "../../notebooks/slide-tokamak-exb.html?v=228e6e52",
+      "widget": "../../notebooks/slide-tokamak-exb.html?v=79c1b53a",
       "region": {
         "x": 0.06734006734006734,
         "y": 0.19047619047619047,

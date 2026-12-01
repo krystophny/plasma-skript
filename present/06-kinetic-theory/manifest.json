@@ -15,154 +15,523 @@
       "repeat": false
     },
     {
-      "src": "p02.svg?v=fe9642dc",
+      "src": "p02.svg?v=4730654e",
+      "kind": "animation",
+      "background": "dark",
+      "alt": "One test particle among hard spheres in a periodic box: straight free flights broken by rare large-angle collisions. Same box, start, speed and clock as the plasma version. Lengths and time are normalized, with unit [1].",
+      "repeat": false,
+      "video": "../media/orbit_gas.mp4?v=765c1ba5",
+      "poster": "../media/orbit-gas.png?v=e5be689d",
+      "loop": true
+    },
+    {
+      "src": "p03.svg?v=428ac8dc",
+      "kind": "animation",
+      "background": "dark",
+      "alt": "One test particle among Debye-screened charges in a periodic box: many simultaneous weak deflections give a smoothly wandering path. Same box, start, speed and clock as the hard-sphere version. Lengths and time are normalized, with unit [1].",
+      "repeat": false,
+      "video": "../media/orbit_plasma.mp4?v=02f1b057",
+      "poster": "../media/orbit-plasma.png?v=86ba3756",
+      "loop": true
+    },
+    {
+      "src": "p04.svg?v=5f9a8cea",
       "kind": "static",
       "background": "light",
-      "alt": "6.3 Convective derivatives and phase-space transport: Lagrangian and Eulerian descriptions",
+      "alt": "6.1 Collisions in gases and plasmas: Hard-sphere and Coulomb collisions",
       "repeat": false
     },
     {
-      "src": "p03.svg?v=1b694f65",
+      "src": "p05.svg?v=941eeb47",
       "kind": "static",
       "background": "light",
-      "alt": "6.3 Convective derivatives and phase-space transport: Advection operator",
+      "alt": "6.1 Collisions in gases and plasmas: Hard-sphere and Coulomb collisions",
+      "repeat": true
+    },
+    {
+      "src": "p06.svg?v=7df5e058",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.1 Collisions in gases and plasmas: Hard-sphere and Coulomb collisions",
+      "repeat": true
+    },
+    {
+      "src": "p07.svg?v=161a5bae",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.1 Collisions in gases and plasmas: Hard-sphere and Coulomb collisions",
+      "repeat": true
+    },
+    {
+      "src": "p08.svg?v=88db353e",
+      "kind": "animation",
+      "background": "dark",
+      "alt": "12 000 test electrons cross a field of fixed singly charged ions. Each ion passed deflects an electron by the exact Rutherford angle, tan(theta/2) = b90/b, in a random direction, with impact parameters b drawn uniformly in area up to b_max = 1000 b90. Left: the accumulated deflection of 70 electrons spreads as a cloud of many small kicks; one ringed electron meets a rare strong encounter (b < b90) and jumps. Upper right: the mean-square deflection grows linearly with path length, with slope 59.2 against 8(ln Lambda + C) = 57.4 per 90-degree mean free path, ln Lambda = ln(b_max/b90) = 6.91 and C = 0.27 from the strong encounters. Lower right: every decade of b above b90 contributes almost the same amount, about 8 ln 10, which is why the logarithm appears; all strong encounters together give less than a tenth. Path length s over lambda90 = 1/(n pi b90^2) and b/b90 have unit [1]; angles are in rad.",
+      "repeat": false,
+      "video": "../media/small_angle_deflections.mp4?v=fd27a53e",
+      "poster": "../media/small-angle-deflections.png?v=5f447a5d",
+      "loop": true
+    },
+    {
+      "src": "p09.svg?v=f69f733a",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.1 Collisions in gases and plasmas: Mean free path",
       "repeat": false
     },
     {
-      "src": "p04.svg?v=9a8405fa",
+      "src": "p10.svg?v=38741fe6",
       "kind": "static",
       "background": "light",
-      "alt": "6.3 Convective derivatives and phase-space transport: Advection operator",
+      "alt": "6.1 Collisions in gases and plasmas: Mean free path",
       "repeat": true
     },
     {
-      "src": "p05.svg?v=9a8405fa",
+      "src": "p11.svg?v=6a0e92b1",
       "kind": "static",
       "background": "light",
-      "alt": "6.3 Convective derivatives and phase-space transport: Advection operator",
+      "alt": "6.1 Collisions in gases and plasmas: Mean free path",
       "repeat": true
     },
     {
-      "src": "p06.svg?v=51d045a4",
+      "src": "p12.svg?v=88b3418f",
       "kind": "static",
       "background": "light",
-      "alt": "6.3 Convective derivatives and phase-space transport: Volume carried by a flow",
+      "alt": "6.1 Collisions in gases and plasmas: Mean free path",
+      "repeat": true
+    },
+    {
+      "src": "p13.svg?v=1b833dd0",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.1 Collisions in gases and plasmas: Mean free path",
+      "repeat": true
+    },
+    {
+      "src": "p14.svg?v=ee7c85ef",
+      "kind": "animation",
+      "background": "dark",
+      "alt": "A point particle sweeps a band of width 2a through randomly placed targets; a collision occurs when a target centre enters the band. The histogram of free lengths approaches exp(-l/lambda)/lambda with lambda = 1/(n sigma), sigma = 2a in two dimensions. Lengths are normalized, with unit [1].",
+      "repeat": false,
+      "video": "../media/mean_free_path.mp4?v=530033e1",
+      "poster": "../media/mean-free-path.png?v=296af753",
+      "loop": true
+    },
+    {
+      "src": "p15.svg?v=24d27872",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.1 Collisions in gases and plasmas: Coulomb cross section and mean free path",
       "repeat": false
     },
     {
-      "src": "p07.svg?v=9074ca62",
+      "src": "p16.svg?v=67f9b2c6",
       "kind": "static",
       "background": "light",
-      "alt": "6.3 Convective derivatives and phase-space transport: Volume change of a flow",
-      "repeat": false
-    },
-    {
-      "src": "p08.svg?v=d4bd066d",
-      "kind": "static",
-      "background": "light",
-      "alt": "6.3 Convective derivatives and phase-space transport: Volume change of a flow",
+      "alt": "6.1 Collisions in gases and plasmas: Coulomb cross section and mean free path",
       "repeat": true
     },
     {
-      "src": "p09.svg?v=11566d20",
+      "src": "p17.svg?v=6f213599",
       "kind": "static",
       "background": "light",
-      "alt": "6.3 Convective derivatives and phase-space transport: Volume change of a flow",
+      "alt": "6.1 Collisions in gases and plasmas: Coulomb cross section and mean free path",
       "repeat": true
     },
     {
-      "src": "p10.svg?v=00f49909",
-      "kind": "static",
-      "background": "light",
-      "alt": "6.3 Convective derivatives and phase-space transport: Volume change of a flow",
-      "repeat": true
-    },
-    {
-      "src": "p11.svg?v=eaaebabc",
-      "kind": "static",
-      "background": "light",
-      "alt": "6.3 Convective derivatives and phase-space transport: Volume change of a flow",
-      "repeat": true
-    },
-    {
-      "src": "p12.svg?v=e245c740",
-      "kind": "static",
-      "background": "light",
-      "alt": "6.3 Convective derivatives and phase-space transport: Volume change of a flow",
-      "repeat": true
-    },
-    {
-      "src": "p13.svg?v=65c229dc",
+      "src": "p18.svg?v=aecf9718",
       "kind": "static",
       "background": "light",
       "alt": "6.2 Distribution functions and phase space: Distribution function",
       "repeat": false
     },
     {
-      "src": "p14.svg?v=938f0949",
+      "src": "p19.svg?v=a0f056df",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.2 Distribution functions and phase space: Distribution function",
+      "repeat": true
+    },
+    {
+      "src": "p20.svg?v=f0f86d2c",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.2 Distribution functions and phase space: Distribution function",
+      "repeat": true
+    },
+    {
+      "src": "p21.svg?v=991cc891",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.2 Distribution functions and phase space: Distribution function",
+      "repeat": true
+    },
+    {
+      "src": "p22.svg?v=aa126243",
+      "kind": "animation",
+      "background": "dark",
+      "alt": "Top, about 700 particle points in the position-velocity plane: a dense band around zero velocity whose density varies along x, and a narrow beam near two and a half thermal speeds. The points are replaced by the smooth distribution f(x, v). Integrating over velocity gives, below, the density n(x), largest at the ends and smallest in the middle, and the bulk velocity u(x), largest where the density is smallest. Square markers from the particle sample lie on the exact curves; neither curve shows that some particles form a beam.",
+      "repeat": false,
+      "video": "../media/particles_to_moments.mp4?v=c4905ca6",
+      "poster": "../media/particles-to-moments.png?v=bb1bd05e",
+      "loop": true
+    },
+    {
+      "src": "p23.svg?v=43cfb55c",
+      "kind": "animation",
+      "background": "dark",
+      "alt": "Particles in a harmonic force field stream through a fixed phase-space cell dx dv. Counters for the four sides (x-flux v f through sides 3 and 4, v-flux a f through sides 1 and 2) and for collisional velocity jumps C add up to the change of the particle number in the cell in every frame. Position, velocity and time are normalized, with unit [1].",
+      "repeat": false,
+      "video": "../media/phase_space_box.mp4?v=26066ad3",
+      "poster": "../media/phase-space-box.png?v=9687b9a7",
+      "loop": true
+    },
+    {
+      "src": "p24.svg?v=2613dc6f",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.4 The Boltzmann and Vlasov equations: Particle balance of a phase-space cell",
+      "repeat": false
+    },
+    {
+      "src": "p25.svg?v=2a8ba7da",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.4 The Boltzmann and Vlasov equations: Particle balance of a phase-space cell",
+      "repeat": true
+    },
+    {
+      "src": "p26.svg?v=352a7a2d",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.4 The Boltzmann and Vlasov equations: Particle balance of a phase-space cell",
+      "repeat": true
+    },
+    {
+      "src": "p27.svg?v=89f80d95",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.4 The Boltzmann and Vlasov equations: Particle balance of a phase-space cell",
+      "repeat": true
+    },
+    {
+      "src": "p28.svg?v=31b73c21",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.4 The Boltzmann and Vlasov equations: Particle balance of a phase-space cell",
+      "repeat": true
+    },
+    {
+      "src": "p29.svg?v=38d92982",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.4 The Boltzmann and Vlasov equations: Particle balance of a phase-space cell",
+      "repeat": true
+    },
+    {
+      "src": "p30.svg?v=21ea29ac",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.4 The Boltzmann and Vlasov equations: Particle balance of a phase-space cell",
+      "repeat": true
+    },
+    {
+      "src": "p31.svg?v=7fe46810",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.4 The Boltzmann and Vlasov equations: Particle balance of a phase-space cell",
+      "repeat": true
+    },
+    {
+      "src": "p32.svg?v=3d06e212",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.4 The Boltzmann and Vlasov equations: Streaming, force and collisions acting on f",
+      "repeat": false
+    },
+    {
+      "src": "p33.svg?v=e7fed455",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.4 The Boltzmann and Vlasov equations: Streaming, force and collisions acting on f",
+      "repeat": true
+    },
+    {
+      "src": "p34.svg?v=cc9da945",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.4 The Boltzmann and Vlasov equations: Streaming, force and collisions acting on f",
+      "repeat": true
+    },
+    {
+      "src": "p35.svg?v=2cefa7d6",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.4 The Boltzmann and Vlasov equations: Streaming, force and collisions acting on f",
+      "repeat": true
+    },
+    {
+      "src": "p36.svg?v=aa91560b",
+      "kind": "animation",
+      "background": "dark",
+      "alt": "An off-centre blob of the distribution function f(x, v, t) in the pendulum well a = -sin x without collisions: f is carried along the orbits, filaments, and its phase-space area is conserved. Position, velocity and time are normalized, with unit [1].",
+      "repeat": false,
+      "video": "../media/phase_space_blob_vlasov.mp4?v=51b25912",
+      "poster": "../media/phase-space-blob-vlasov.png?v=d2b975a9",
+      "loop": true
+    },
+    {
+      "src": "p37.svg?v=49bf8399",
+      "kind": "animation",
+      "background": "dark",
+      "alt": "The same blob, start and clock as the collisionless case, with BGK collisions that redraw v from the local Maxwellian: the filaments smear out and f(v) relaxes. Position, velocity and time are normalized, with unit [1].",
+      "repeat": false,
+      "video": "../media/phase_space_blob_bgk.mp4?v=c0fa5317",
+      "poster": "../media/phase-space-blob-bgk.png?v=97101e5e",
+      "loop": true
+    },
+    {
+      "src": "p38.svg?v=71ea1eda",
+      "kind": "animation",
+      "background": "dark",
+      "alt": "Six hundred elastic hard disks in a box start with the same speed v0 in random directions, far from equilibrium. Collisions spread the speeds: within about four collisions per disk the speed histogram settles on the two-dimensional Maxwellian at the same energy, f(v) = (2v/v0^2) exp(-v^2/v0^2) with k_B T = m v0^2/2, and the entropy of the velocity distribution rises from near zero to the Maxwellian value 1 + ln(pi) and then stays flat. The total kinetic energy is conserved to round-off. Speeds in v0, time in mean collision times, entropy per disk, all with unit [1].",
+      "repeat": false,
+      "video": "../media/hard_sphere_relaxation.mp4?v=06723977",
+      "poster": "../media/hard-sphere-relaxation.png?v=c93250d5",
+      "loop": true
+    },
+    {
+      "src": "p39.svg?v=518e340e",
+      "kind": "animation",
+      "background": "dark",
+      "alt": "A passive field g(x, t) carried by the cellular flow u = (sin pi x cos pi y, -cos pi x sin pi y): a parcel moving with u sees constant g (Dg/Dt = 0), while a fixed probe sees dg/dt = -u . grad g. Lengths and time are normalized, with unit [1].",
+      "repeat": false,
+      "video": "../media/euler_lagrange.mp4?v=5ca9ed53",
+      "poster": "../media/euler-lagrange.png?v=47c7ce1c",
+      "loop": true
+    },
+    {
+      "src": "p40.svg?v=df7a4b5a",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.3 Convective derivatives and phase-space transport: Convective derivative",
+      "repeat": false
+    },
+    {
+      "src": "p41.svg?v=f4f1f718",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.3 Convective derivatives and phase-space transport: Convective derivative",
+      "repeat": true
+    },
+    {
+      "src": "p42.svg?v=0338881f",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.3 Convective derivatives and phase-space transport: Convective derivative",
+      "repeat": true
+    },
+    {
+      "src": "p43.svg?v=e8e4c540",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.3 Convective derivatives and phase-space transport: Convective derivative",
+      "repeat": true
+    },
+    {
+      "src": "p44.svg?v=1f35fbf3",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.4 The Boltzmann and Vlasov equations: Conservative and convective Boltzmann equation",
+      "repeat": false
+    },
+    {
+      "src": "p45.svg?v=60b90339",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.4 The Boltzmann and Vlasov equations: Conservative and convective Boltzmann equation",
+      "repeat": true
+    },
+    {
+      "src": "p46.svg?v=508ab123",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.4 The Boltzmann and Vlasov equations: Conservative and convective Boltzmann equation",
+      "repeat": true
+    },
+    {
+      "src": "p47.svg?v=89078af3",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.4 The Boltzmann and Vlasov equations: Conservative and convective Boltzmann equation",
+      "repeat": true
+    },
+    {
+      "src": "p48.svg?v=0f522bfa",
+      "kind": "animation",
+      "background": "dark",
+      "alt": "A localized cloud of phase-space samples stretches and shifts to the right. The horizontal axis is position divided by L0 and the vertical axis is velocity divided by v0; time is normalized by L0/v0. Each sample keeps its velocity while its position advances, so faster samples move farther and the cloud shears. Horizontal characteristic arrows have lengths proportional to velocity.",
+      "repeat": false,
+      "video": "../media/phase_space_advection.mp4?v=d1004fb0",
+      "poster": "../media/phase-space-advection.png?v=91254b9f",
+      "loop": true
+    },
+    {
+      "src": "p49.svg?v=572947e3",
+      "kind": "static",
+      "background": "light",
+      "alt": "Kinetic theory summary",
+      "repeat": false
+    },
+    {
+      "src": "p50.svg?v=afa2af3a",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.3 Convective derivatives and phase-space transport: Lagrangian and Eulerian descriptions",
+      "repeat": false
+    },
+    {
+      "src": "p51.svg?v=7ec547cf",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.3 Convective derivatives and phase-space transport: Advection operator",
+      "repeat": false
+    },
+    {
+      "src": "p52.svg?v=3cd71b87",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.3 Convective derivatives and phase-space transport: Advection operator",
+      "repeat": true
+    },
+    {
+      "src": "p53.svg?v=3cd71b87",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.3 Convective derivatives and phase-space transport: Advection operator",
+      "repeat": true
+    },
+    {
+      "src": "p54.svg?v=3b22be5b",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.3 Convective derivatives and phase-space transport: Volume carried by a flow",
+      "repeat": false
+    },
+    {
+      "src": "p55.svg?v=263366c8",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.3 Convective derivatives and phase-space transport: Volume change of a flow",
+      "repeat": false
+    },
+    {
+      "src": "p56.svg?v=79379438",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.3 Convective derivatives and phase-space transport: Volume change of a flow",
+      "repeat": true
+    },
+    {
+      "src": "p57.svg?v=23c646da",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.3 Convective derivatives and phase-space transport: Volume change of a flow",
+      "repeat": true
+    },
+    {
+      "src": "p58.svg?v=47633ebd",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.3 Convective derivatives and phase-space transport: Volume change of a flow",
+      "repeat": true
+    },
+    {
+      "src": "p59.svg?v=17935a86",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.3 Convective derivatives and phase-space transport: Volume change of a flow",
+      "repeat": true
+    },
+    {
+      "src": "p60.svg?v=bd655a58",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.3 Convective derivatives and phase-space transport: Volume change of a flow",
+      "repeat": true
+    },
+    {
+      "src": "p61.svg?v=fbb3efc8",
+      "kind": "static",
+      "background": "light",
+      "alt": "6.2 Distribution functions and phase space: Distribution function",
+      "repeat": false
+    },
+    {
+      "src": "p62.svg?v=0382e83a",
       "kind": "static",
       "background": "light",
       "alt": "6.3 Convective derivatives and phase-space transport: Flow in phase space",
       "repeat": false
     },
     {
-      "src": "p15.svg?v=770f56e3",
+      "src": "p63.svg?v=2397af3c",
       "kind": "static",
       "background": "light",
       "alt": "6.4 The Boltzmann and Vlasov equations: Non-interacting particles in a given field",
       "repeat": false
     },
     {
-      "src": "p16.svg?v=b54d9e71",
+      "src": "p64.svg?v=5fa208ab",
       "kind": "static",
       "background": "light",
       "alt": "6.4 The Boltzmann and Vlasov equations: Vlasov equation for given fields",
       "repeat": false
     },
     {
-      "src": "p17.svg?v=999209d9",
+      "src": "p65.svg?v=7273d359",
       "kind": "static",
       "background": "light",
       "alt": "6.4 The Boltzmann and Vlasov equations: Vlasov equation for given fields",
       "repeat": true
     },
     {
-      "src": "p18.svg?v=e4ca974a",
+      "src": "p66.svg?v=7431dadf",
       "kind": "static",
       "background": "light",
       "alt": "6.4 The Boltzmann and Vlasov equations: Vlasov equation for given fields",
       "repeat": true
     },
     {
-      "src": "p19.svg?v=75226924",
+      "src": "p67.svg?v=e12d6c2c",
       "kind": "static",
       "background": "light",
       "alt": "6.4 The Boltzmann and Vlasov equations: Vlasov equation for given fields",
       "repeat": true
     },
     {
-      "src": "p20.svg?v=fd8a95f1",
+      "src": "p68.svg?v=e54f407a",
       "kind": "static",
       "background": "light",
       "alt": "6.2 Distribution functions and phase space: Many particles as delta peaks",
       "repeat": false
     },
     {
-      "src": "p21.svg?v=1133680b",
+      "src": "p69.svg?v=a4efd763",
       "kind": "static",
       "background": "light",
       "alt": "6.2 Distribution functions and phase space: Many particles as delta peaks",
       "repeat": true
     },
     {
-      "src": "p22.svg?v=b1b36b2a",
+      "src": "p70.svg?v=28ea4fd3",
       "kind": "static",
       "background": "light",
       "alt": "6.2 Distribution functions and phase space: Many particles as delta peaks",
       "repeat": true
     },
     {
-      "src": "p23.svg?v=fcae92a1",
+      "src": "p71.svg?v=fcae92a1",
       "kind": "animation",
       "background": "dark",
       "alt": "Particles on a line are a sum of delta spikes. Placing a Gaussian kernel of width h on every particle and summing gives a smooth density; the same result follows from sliding the kernel along x and adding the kernel values at all particles, which is the convolution of the kernel with the spike sum. Positions in units of the mean particle spacing, with unit [1].",
@@ -172,7 +541,7 @@
       "loop": false
     },
     {
-      "src": "p24.svg?v=f26cdd00",
+      "src": "p72.svg?v=f26cdd00",
       "kind": "animation",
       "background": "dark",
       "alt": "The kernel width h is varied from 0.25 to 20 mean particle spacings for particles drawn from a known density. Narrow kernels return the spikes and statistical noise, which falls like 1/sqrt(particles per kernel width); wide kernels smooth away real structure. The lower panel shows noise, bias and total error. Positions in units of the mean particle spacing, with unit [1].",
@@ -182,105 +551,105 @@
       "loop": false
     },
     {
-      "src": "p25.svg?v=6e5c78ed",
+      "src": "p73.svg?v=6034fc58",
       "kind": "static",
       "background": "light",
       "alt": "6.4 The Boltzmann and Vlasov equations: Smoothing and advection",
       "repeat": false
     },
     {
-      "src": "p26.svg?v=b1b0d679",
+      "src": "p74.svg?v=08f13439",
       "kind": "static",
       "background": "light",
       "alt": "6.4 The Boltzmann and Vlasov equations: Many-particle distribution and its marginal",
       "repeat": false
     },
     {
-      "src": "p27.svg?v=5660b5b0",
+      "src": "p75.svg?v=da32e3a3",
       "kind": "static",
       "background": "light",
       "alt": "6.4 The Boltzmann and Vlasov equations: Many-particle distribution and its marginal",
       "repeat": true
     },
     {
-      "src": "p28.svg?v=d81bb590",
+      "src": "p76.svg?v=3ea82238",
       "kind": "static",
       "background": "light",
       "alt": "6.4 The Boltzmann and Vlasov equations: Many-particle distribution and its marginal",
       "repeat": true
     },
     {
-      "src": "p29.svg?v=2b7da276",
+      "src": "p77.svg?v=de240094",
       "kind": "static",
       "background": "light",
       "alt": "6.4 The Boltzmann and Vlasov equations: Many-particle distribution and its marginal",
       "repeat": true
     },
     {
-      "src": "p30.svg?v=7765322c",
+      "src": "p78.svg?v=ca414cc9",
       "kind": "static",
       "background": "light",
       "alt": "6.4 The Boltzmann and Vlasov equations: Interactions: mean field and collisions",
       "repeat": false
     },
     {
-      "src": "p31.svg?v=eb55d610",
+      "src": "p79.svg?v=c82bd569",
       "kind": "static",
       "background": "light",
       "alt": "6.4 The Boltzmann and Vlasov equations: Interactions: mean field and collisions",
       "repeat": true
     },
     {
-      "src": "p32.svg?v=0817ebbe",
+      "src": "p80.svg?v=916a31e9",
       "kind": "static",
       "background": "light",
       "alt": "6.4 The Boltzmann and Vlasov equations: Interactions: mean field and collisions",
       "repeat": true
     },
     {
-      "src": "p33.svg?v=fd8fd1dc",
+      "src": "p81.svg?v=c4493659",
       "kind": "static",
       "background": "light",
       "alt": "6.4 The Boltzmann and Vlasov equations: Interactions: mean field and collisions",
       "repeat": true
     },
     {
-      "src": "p34.svg?v=07161356",
+      "src": "p82.svg?v=f62ec7f7",
       "kind": "static",
       "background": "light",
       "alt": "6.1 Collisions in gases and plasmas: Mean free path",
       "repeat": false
     },
     {
-      "src": "p35.svg?v=36e79351",
+      "src": "p83.svg?v=b90284f5",
       "kind": "static",
       "background": "light",
       "alt": "6.1 Collisions in gases and plasmas: Coulomb collisions",
       "repeat": false
     },
     {
-      "src": "p36.svg?v=d62f6895",
+      "src": "p84.svg?v=c63be256",
       "kind": "static",
       "background": "light",
       "alt": "6.1 Collisions in gases and plasmas: Collision frequency and collisionality",
       "repeat": false
     },
     {
-      "src": "p37.svg?v=13a21c74",
+      "src": "p85.svg?v=608b2b98",
       "kind": "static",
       "background": "light",
       "alt": "6.4 The Boltzmann and Vlasov equations: Boltzmann equation",
       "repeat": false
     },
     {
-      "src": "p38.svg?v=3fdcaf29",
+      "src": "p86.svg?v=3bc8598c",
       "kind": "static",
       "background": "light",
       "alt": "6.4 The Boltzmann and Vlasov equations: Boltzmann equation",
       "repeat": true
     },
     {
-      "src": "p39.svg?v=3fdcaf29",
+      "src": "p87.svg?v=3bc8598c",
       "kind": "static",
       "background": "light",
       "alt": "6.4 The Boltzmann and Vlasov equations: Boltzmann equation",
