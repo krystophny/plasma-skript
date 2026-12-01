@@ -8,6 +8,23 @@ smoothing, many-particle distribution and marginal, then interactions and
 collisions (6.1) leading to the Boltzmann equation. Figures: `derivations/plot_phase_space_flow.py` (all trajectories
 RK4, areas and densities computed from them).
 
+Board route (2026-12-01), before page 1 below: exam question 3 (a)-(f) as
+pictures, formulas and names only, without page titles; Chris derives on the
+board. Drawings in `kinetic-board.typ` (CeTZ, fixed point sets from
+`kinetic-board-points.py`); the phase-space cell follows the idea of Inan and
+Gołkowski (2011) Fig. 3.3 in an own drawing. New animations: matplotlib sources
+in `animations/board/`, registered as supplementary chapter-6 animations.
+
+| Q | Section | Pages | Content |
+|---|---|---|---|
+| a | 6.1 | `orbit-gas`, `orbit-plasma`; board, 4 steps; `small-angle-deflections` | V(r) hard sphere vs screened Coulomb, d ≪ n^(−1/3) vs N_D ≫ 1, Δθ ~ 1 vs ΣΔθ² ~ 1, ν = nσv, ν_ei |
+| b | 6.1 | board, 5 steps; `mean-free-path`; board, 3 steps | swept cylinder σ = πa², nσλ = 1, λ = 1/(nσ), ν = v/λ, S = e^(−ℓ/λ); b90, ln Λ, σ_C ∝ ln Λ/v⁴, λ ∝ T²/(n ln Λ), Kn, air 70 nm vs tokamak 10 km |
+| c | 6.2 | board, 4 steps; `particles-to-moments` | particles in (x, v), cell ΔN, dN = f d³r d³v, n = ∫ f d³v, N, Maxwellian |
+| d | 6.4 | `phase-space-box`; board, 8 steps; board, 4 steps; `phase-space-blob-vlasov`, `phase-space-blob-bgk`, `hard-sphere-relaxation` | fluxes through sides 1–4 and collision jumps C, balance, Taylor, 1D and 6D conservative form; f under free streaming, force, collisions |
+| e | 6.3 | `euler-lagrange`; board, 4 steps | parcel (Lagrange), probe (Euler), chain rule, D/Dt in phase space |
+| f | 6.4 | board, 4 steps; `phase-space-advection` | conservative form, product rule with ∇_r·v = 0 and ∇_v·(v×B) = 0, convective form, Vlasov, Liouville |
+| all | — | summary | one cell per question |
+
 | # | Section | Page | Content |
 |---|---|---|---|
 | 1 | — | Title | |
