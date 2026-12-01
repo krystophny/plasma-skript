@@ -421,6 +421,76 @@
       "appearance": "dark",
       "supplementary_chapter": "chapters/12-introduction-waves.html",
       "supplementary_description": "A Gaussian packet of transverse electromagnetic waves in a cold electron plasma, with carrier wavenumber k0 = omega_pe/c and envelope width 10 c/omega_pe, is built from Fourier modes that each advance with their own frequency from omega^2 = omega_pe^2 + c^2 k^2. A dot follows one crest and a triangle the envelope peak, both measured from the computed field; a dashed line moves at the speed of light. The crest starts behind the light front and overtakes it, while the envelope falls behind. The dispersion diagram of the same packet shows the chord slope omega/k (phase velocity) and the tangent slope d omega/dk (group velocity). Measured: v_phi = 1.406 c and v_g = 0.705 c against 1.414 c and 0.707 c, with v_phi v_g = 0.991 c^2; the 1 % difference comes from the finite spectral width and shrinks for a narrower spectrum. Position x omega_pe/c, time omega_pe t, wavenumber c k/omega_pe, frequency omega/omega_pe and field E/E0 are normalized, with unit [1]."
+    },
+    "orbit-gas": {
+      "supplementary_chapter": "chapters/06-kinetic-theory.html",
+      "supplementary_description": "One test particle among hard spheres in a periodic box: straight free flights broken by rare large-angle collisions. Same box, start, speed and clock as the plasma version. Lengths and time are normalized, with unit [1].",
+      "fallback_url": "https://cloud.tugraz.at/public.php/dav/files/S4bwLaYWgXtHQak/animations/orbit_gas.mp4",
+      "poster": "media/posters/orbit-gas.png",
+      "player_url": "https://krystophny.github.io/plasma-skript/animations/orbit-gas.html",
+      "stream_url": "https://cloud.tugraz.at/public.php/dav/files/S4bwLaYWgXtHQak/animations/orbit_gas.mp4?v=765c1ba579826e90",
+      "mp4_sha256": "765c1ba579826e900b55abc4ece77485c22ed5e32f17b26cceb7f21a129c6b99",
+      "appearance": "dark"
+    },
+    "orbit-plasma": {
+      "supplementary_chapter": "chapters/06-kinetic-theory.html",
+      "supplementary_description": "One test particle among Debye-screened charges in a periodic box: many simultaneous weak deflections give a smoothly wandering path. Same box, start, speed and clock as the hard-sphere version. Lengths and time are normalized, with unit [1].",
+      "fallback_url": "https://cloud.tugraz.at/public.php/dav/files/S4bwLaYWgXtHQak/animations/orbit_plasma.mp4",
+      "poster": "media/posters/orbit-plasma.png",
+      "player_url": "https://krystophny.github.io/plasma-skript/animations/orbit-plasma.html",
+      "stream_url": "https://cloud.tugraz.at/public.php/dav/files/S4bwLaYWgXtHQak/animations/orbit_plasma.mp4?v=02f1b057ee9849f7",
+      "mp4_sha256": "02f1b057ee9849f767d48112bf898876aea01b62f2a85be7f5fc9e585b36394b",
+      "appearance": "dark"
+    },
+    "mean-free-path": {
+      "supplementary_chapter": "chapters/06-kinetic-theory.html",
+      "supplementary_description": "A point particle sweeps a band of width 2a through randomly placed targets; a collision occurs when a target centre enters the band. The histogram of free lengths approaches exp(-l/lambda)/lambda with lambda = 1/(n sigma), sigma = 2a in two dimensions. Lengths are normalized, with unit [1].",
+      "fallback_url": "https://cloud.tugraz.at/public.php/dav/files/S4bwLaYWgXtHQak/animations/mean_free_path.mp4",
+      "poster": "media/posters/mean-free-path.png",
+      "player_url": "https://krystophny.github.io/plasma-skript/animations/mean-free-path.html",
+      "stream_url": "https://cloud.tugraz.at/public.php/dav/files/S4bwLaYWgXtHQak/animations/mean_free_path.mp4?v=530033e10ed24c51",
+      "mp4_sha256": "530033e10ed24c51f60386171252bfa12dcc0e92bc741bc17fcd0e726ded9134",
+      "appearance": "dark"
+    },
+    "phase-space-box": {
+      "supplementary_chapter": "chapters/06-kinetic-theory.html",
+      "supplementary_description": "Particles in a harmonic force field stream through a fixed phase-space cell dx dv. Counters for the four sides (x-flux v f through sides 3 and 4, v-flux a f through sides 1 and 2) and for collisional velocity jumps C add up to the change of the particle number in the cell in every frame. Position, velocity and time are normalized, with unit [1].",
+      "fallback_url": "https://cloud.tugraz.at/public.php/dav/files/S4bwLaYWgXtHQak/animations/phase_space_box.mp4",
+      "poster": "media/posters/phase-space-box.png",
+      "player_url": "https://krystophny.github.io/plasma-skript/animations/phase-space-box.html",
+      "stream_url": "https://cloud.tugraz.at/public.php/dav/files/S4bwLaYWgXtHQak/animations/phase_space_box.mp4?v=26066ad39ce60110",
+      "mp4_sha256": "26066ad39ce60110d4ec533851876abbde46a2158bb0cdabb705cbad431dd993",
+      "appearance": "dark"
+    },
+    "phase-space-blob-vlasov": {
+      "supplementary_chapter": "chapters/06-kinetic-theory.html",
+      "supplementary_description": "An off-centre blob of the distribution function f(x, v, t) in the pendulum well a = -sin x without collisions: f is carried along the orbits, filaments, and its phase-space area is conserved. Position, velocity and time are normalized, with unit [1].",
+      "fallback_url": "https://cloud.tugraz.at/public.php/dav/files/S4bwLaYWgXtHQak/animations/phase_space_blob_vlasov.mp4",
+      "poster": "media/posters/phase-space-blob-vlasov.png",
+      "player_url": "https://krystophny.github.io/plasma-skript/animations/phase-space-blob-vlasov.html",
+      "stream_url": "https://cloud.tugraz.at/public.php/dav/files/S4bwLaYWgXtHQak/animations/phase_space_blob_vlasov.mp4?v=51b2591268db9ff9",
+      "mp4_sha256": "51b2591268db9ff9603adfef899429e1b09f0f382190a30089be9b234b6610fe",
+      "appearance": "dark"
+    },
+    "phase-space-blob-bgk": {
+      "supplementary_chapter": "chapters/06-kinetic-theory.html",
+      "supplementary_description": "The same blob, start and clock as the collisionless case, with BGK collisions that redraw v from the local Maxwellian: the filaments smear out and f(v) relaxes. Position, velocity and time are normalized, with unit [1].",
+      "fallback_url": "https://cloud.tugraz.at/public.php/dav/files/S4bwLaYWgXtHQak/animations/phase_space_blob_bgk.mp4",
+      "poster": "media/posters/phase-space-blob-bgk.png",
+      "player_url": "https://krystophny.github.io/plasma-skript/animations/phase-space-blob-bgk.html",
+      "stream_url": "https://cloud.tugraz.at/public.php/dav/files/S4bwLaYWgXtHQak/animations/phase_space_blob_bgk.mp4?v=c0fa5317d050fa26",
+      "mp4_sha256": "c0fa5317d050fa26e2a4fcfa014593474629cd9cba120a23c4a5016ceba0d7a8",
+      "appearance": "dark"
+    },
+    "euler-lagrange": {
+      "supplementary_chapter": "chapters/06-kinetic-theory.html",
+      "supplementary_description": "A passive field g(x, t) carried by the cellular flow u = (sin pi x cos pi y, -cos pi x sin pi y): a parcel moving with u sees constant g (Dg/Dt = 0), while a fixed probe sees dg/dt = -u . grad g. Lengths and time are normalized, with unit [1].",
+      "fallback_url": "https://cloud.tugraz.at/public.php/dav/files/S4bwLaYWgXtHQak/animations/euler_lagrange.mp4",
+      "poster": "media/posters/euler-lagrange.png",
+      "player_url": "https://krystophny.github.io/plasma-skript/animations/euler-lagrange.html",
+      "stream_url": "https://cloud.tugraz.at/public.php/dav/files/S4bwLaYWgXtHQak/animations/euler_lagrange.mp4?v=5ca9ed53b27e661d",
+      "mp4_sha256": "5ca9ed53b27e661dfe9cacd74d49e8578fc0ddf4a5e8f4495c2d43bbe85ed6d8",
+      "appearance": "dark"
     }
   }
 }

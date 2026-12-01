@@ -1,5 +1,6 @@
 #import "theme.typ": *
 #import "@preview/physica:0.9.8": dv, pdv, grad, div
+#import "kinetic-board.typ": board-canvas, board-orbits-range, board-mean-free-path, board-coulomb-mfp, board-distribution, board-box, board-f-sketches, board-convective, board-forms, board-summary
 #show: deck.with(chapter: 6)
 // Row i appears at build step i + 1, or at steps.at(i); outside a build all show.
 #let step-of(i, steps) = if steps == auto { i + 1 } else { steps.at(i) }
@@ -10,6 +11,53 @@
 #let symbols(body) = at(1, 12, y: 146mm, note(body))
 #let D = math.upright("D")
 #let arnold = [V. I. Arnold, _Mathematical Methods of Classical Mechanics_, 2nd ed., Springer (1989), §16, #link("https://doi.org/10.1007/978-1-4757-2063-1")[doi:10.1007/978-1-4757-2063-1]]
+
+// Board route through exam question 3 (a)-(f): pictures, formulas and names
+// only, no page titles; the derivation is spoken and written on the board.
+// `title` names the page for the presenter overview only.
+#let board(spec, section, title) = build(spec.at(0), page(margin: 10mm, foreground: page-number)[
+  #repeat-marker
+  #present-page(title: title, section: section)
+  #context board-canvas(spec, if build-state.get() == none { spec.at(0) } else { build-state.get() })
+])
+
+// ------------------------------------------------ board (a) gas and plasma
+#animation-page("orbit-gas", "orbit_gas", section: "kinetic-collisions")
+#animation-page("orbit-plasma", "orbit_plasma", section: "kinetic-collisions")
+#board(board-orbits-range, "kinetic-collisions", [Hard-sphere and Coulomb collisions])
+#animation-page("small-angle-deflections", "small_angle_deflections", section: "kinetic-collisions")
+
+// ------------------------------------------------ board (b) mean free path
+#board(board-mean-free-path, "kinetic-collisions", [Mean free path])
+#animation-page("mean-free-path", "mean_free_path", section: "kinetic-collisions")
+#board(board-coulomb-mfp, "kinetic-collisions", [Coulomb cross section and mean free path])
+
+// ------------------------------------------------ board (c) distribution function
+#board(board-distribution, "kinetic-distribution", [Distribution function])
+#animation-page("particles-to-moments", "particles_to_moments", section: "kinetic-distribution")
+
+// ------------------------------------------------ board (d) fluxes through a phase-space cell
+#animation-page("phase-space-box", "phase_space_box", section: "kinetic-boltzmann")
+#board(board-box, "kinetic-boltzmann", [Particle balance of a phase-space cell])
+#board(board-f-sketches, "kinetic-boltzmann", [Streaming, force and collisions acting on f])
+#animation-page("phase-space-blob-vlasov", "phase_space_blob_vlasov", section: "kinetic-boltzmann")
+#animation-page("phase-space-blob-bgk", "phase_space_blob_bgk", section: "kinetic-boltzmann")
+#animation-page("hard-sphere-relaxation", "hard_sphere_relaxation", section: "kinetic-boltzmann")
+
+// ------------------------------------------------ board (e) convective derivative
+#animation-page("euler-lagrange", "euler_lagrange", section: "kinetic-derivatives")
+#board(board-convective, "kinetic-derivatives", [Convective derivative])
+
+// ------------------------------------------------ board (f) conservative and convective form
+#board(board-forms, "kinetic-boltzmann", [Conservative and convective Boltzmann equation])
+#animation-page("phase-space-advection", "phase_space_advection", section: "kinetic-derivatives")
+
+// ------------------------------------------------ board summary (a)-(f)
+#page(margin: 10mm, foreground: page-number)[
+  #repeat-marker
+  #present-page(title: [Kinetic theory summary], section: none)
+  #board-summary
+]
 
 // ------------------------------------------------ 1 Lagrange and Euler
 #slide(section: "kinetic-derivatives", title: [Lagrangian and Eulerian descriptions])[
